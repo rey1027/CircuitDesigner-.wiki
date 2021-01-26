@@ -1,0 +1,3 @@
+-Los nodos
+-El dijkstra 
+-Importación del Circuito
