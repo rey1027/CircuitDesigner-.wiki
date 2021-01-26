@@ -1,0 +1,2 @@
+-Cambios en el diseño
+-Implementación del grafo 
