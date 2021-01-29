@@ -1,10 +1,10 @@
 ![](https://cdn.discordapp.com/attachments/739998009596837921/804519721688105001/unknown.png)
 
-El programa empieza con un menú principal en el cual están las opciones de acceder a las pantallas de créditos e inicio del sistema principal.
+El programa empieza con un menú principal en el cual están las opciones de acceder a las pantallas de créditos e inicio al diseñador de circuito.
 
 ![](https://cdn.discordapp.com/attachments/739998009596837921/804520833254686780/unknown.png)
 
-Una vez ya en el sistema principal se pueden llevar acabo las funciones de diseñar, simular, importar y exportar. A la derecha se tiene un panel de botones para desarrollar todas las funciones, cabe destacar que el sistema inicia en modo de diseño. Los primeros botones de arriba hacia abajo se identifican como los de selección de elementos a poner en el diseño, seguidos de las cajas de texto para indicar el nombre y valor de cada uno. Luego seguirían los botones para rotar y eliminar los elementos ya puestos en el diseño. Por ultimo se encuentran los botones de exportar e importar con la respectiva caja de texto para indicar el nombre del diseño que se quiere importar o exportar, seguido a ellos el botón para poner el programa en modo simulación.También esta la opción de devolverse al menú de inicio con las tres flechas al lado del botón de simulación.
+Una vez ya en el sistema principal se pueden llevar acabo las funciones de diseñar, simular, importar y exportar. A la derecha se tiene un panel de botones para desarrollar todas las funciones, cabe destacar que el sistema inicia en modo de diseño. Los primeros botones de arriba hacia abajo se identifican como los de selección de elementos a poner en el diseño, seguidos de las cajas de texto para indicar el nombre y valor de cada uno. Luego seguirían los botones para rotar y eliminar los elementos ya puestos en el diseño. Por ultimo se encuentran los botones de exportar e importar con la respectiva caja de texto para indicar el nombre del diseño que se quiere importar o exportar, seguido a ellos el botón para poner el programa en modo simulación. También esta la opción de devolverse al menú de inicio con las tres flechas al lado del botón de simulación.
 
 ![](https://cdn.discordapp.com/attachments/739998009596837921/804524018430378004/unknown.png)
 
