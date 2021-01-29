@@ -1,3 +1,5 @@
--Un Correcto Modo de Simulación con componentes horizontal 
+# Un Correcto Modo de Simulación con componentes horizontales
+Es posible girar los componentes al igual que realizar conexiones con ellos aunque estén en posición horizontal; el problema viene cuando si al entrar al modo simulación, hay un componente horizontal, este interfiere con todo el correcto funcionamiento del modo. Se reviso en varias ocasiones el error en busca de una solución, pero no fue posible arreglarlo, ya que de alguna manera no es posible detectar los puntos de enlace de estos elementos, algunas veces lo hace, pero incorrectamente. Todo esto terminaría afectando todos los demás modos y el circuito en general. 
+
 # Calculo de la Ley de Ohm
 Esto fue dificultad al no conocer mucho sobre el área de electrónica, al ser esto apartado extra del proyecto no se investigo mucho al respecto, ya que habían cosas como prioridad, al final del la realización del diseñador de circuitos se intento implementar, pero no se logro adecuar al código de programación porque generaba algunos errores
