@@ -1,3 +1,2 @@
--Los nodos
--El dijkstra 
--Importación del Circuito
+-Un Correcto Modo de Simulación con componentes horizontal 
+-Calculo de la Ley de Ohm
